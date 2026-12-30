@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Wintercult is an extreme sports website that covers skiing, snowboarding, and hockey.">
+    <meta name="author" description="Pedro">
+    <title>WinterCult</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="icon" href="./assets/img/logo.png">
+    <script src="./assets/js/burguer.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header class="site-header">
+        <div class="container header__inner">
+            <a href="#" class="brand" aria-label="The wintercult - HOME">
+                <img class="brand__logo" src="./assets/img/logo.png" alt="">
+            </a>
+
+            <!-- Burger Menu -->
+             <button class="menu-toggle" id="nav-icon" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open Menu">
+                <span></span><span></span><span></span>
+             </button>
+
+             <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                <ul class="primary-nav__list"> 
+                    <li><a href="#" class="nav-link active" data-replace="HOME" aria-label="Home section"><span>HOME</span></a></li>
+                    <li><a href="./sport.html" class="nav-link" data-replace="Sport" aria-label="Sport section"><span>SPORTS</span></a></li>
+                    <li><a href="./events.html" class="nav-link" data-replace="MENU" aria-label="Menu section"><span>EVENTS</span></a></li>
+                    <li><a href="./contact.html" class="nav-link" data-replace="CONTACT" aria-label="Contact section"><span>CONTACT</span></a></li>
+                </ul>
+
+             </nav>
+             
+        </div>
+        <div id="progress" aria-hidden="true"></div>
+    </header>
+
+    <main class="main-content" id="main-content">
+        <section class="hero">
+            <input type="radio" name="hero-slide" id="s1" checked>
+            <input type="radio" name="hero-slide" id="s2">
+            <input type="radio" name="hero-slide" id="s3">
+
+            <div class="hero-viewport">
+                <div class="hero-track">
+
+                    <!-- SLIDE 1: SNOWBOARD -->
+                    <div class="hero-slide slide-1">
+                        <div class="hero-content">
+                            <div class="hero-content-left">
+                                <h1>Own the powder.</h1>
+                                <h1>Find your flow.</h1>
+                                <h4>Snowboarding is about mastering the mountain sideways on a single board—pure balance, freedom, and adrenaline in every descent.</h4>
+                                <div class="btn">
+                                    <a href="./events.html"><button type="button">view events</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 2: ESQUÍ -->
+                    <div class="hero-slide slide-2">
+                        <div class="hero-content">
+                            <div class="hero-content-left">
+                                <h1>No limits, just</h1>
+                                <h1>mountains.</h1>
+                                <h4>From pristine powder to steep slopes, discover the freedom of carving your own line down every peak.</h4>
+                                <div class="btn">
+                                    <a href="./events.html"><button type="button">view events</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 3: HOCKEY -->
+                    <div class="hero-slide slide-3">
+                        <div class="hero-content">
+                            <div class="hero-content-left">
+                                <h1>Own the ice. Leave</h1>
+                                <h1>your mark.</h1>
+                                <h4>Speed, precision, and pure intensity. Every shift is a new challenge—feel the adrenaline and push your limits on the rink.</h4>
+                                <div class="btn">
+                                    <a href="./events.html"><button type="button">view events</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <label class="arrow prev p2" for="s1" aria-label="Anterior slide">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 12H5"></path>
+                    <path d="M12 19l-7-7 7-7"></path>
+                </svg>
+            </label>
+            <label class="arrow prev p3" for="s2" aria-label="Anterior slide">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 12H5"></path>
+                    <path d="M12 19l-7-7 7-7"></path>
+                </svg>
+            </label>
+            <label class="arrow next n1" for="s2" aria-label="Siguiente slide">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="M12 5l7 7-7 7"></path>
+                </svg>
+            </label>
+            <label class="arrow next n2" for="s3" aria-label="Siguiente slide">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="M12 5l7 7-7 7"></path>
+                </svg>
+            </label>
+
+            <div class="nav-slider">
+                <label for="s1" aria-label="Slide 1: Snowboard"></label>
+                <label for="s2" aria-label="Slide 2: Esquí"></label>
+                <label for="s3" aria-label="Slide 3: Hockey"></label>
+            </div>
+
+        </section>
+
+        <section class="introduction">
+            <div class="introduction-content">
+                <div class="eyebrow">
+                    <h3>01 - Introduction</h3>
+                </div>
+                <div class="introduction-title">
+                    <div class="title">
+                        <h1>Welcome to winter</h1>
+                        <h1>cult</h1>
+                    </div>
+                    <div class="subtitle">
+                        <h2>Where the cold begins.</h4>
+                    </div>
+                </div>
+
+                <div class="introduction-content2">
+                    <div class="introduction-text">
+                        <p>Extreme cold sets the stage for the fastest and most technical sports on the planet. From vertical off-piste descents and halfpipe aerials to high-speed ice hockey collisions over 60 km/h, discover the essence, rules, and legends of snowboarding, skiing, and ice hockey.</p>
+                        <p>Beyond raw speed, these disciplines demand absolute precision and fearless commitment. Forged in sub-zero temperatures—from backcountry freeride culture to championship arenas—explore the technical breakdowns, iconic rivalries, and cutting-edge gear behind the athletes who thrive in the cold.</p>
+                    </div>
+                    <div class="introduction-img">
+                        <img src="./assets/img/IntroductionImage.png" alt="Imagen De montaña">
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="introduction2">
+            <div class="introduction2-text">
+                <div class="text1">
+                    <h1>03</h1>
+                    <h2>Winter Disciplines</h2>
+                </div>
+                <div class="text2">
+                    <h1>160+</h1>
+                    <h2>KM/H Slapshot Speed</h2>
+                </div>
+                <div class="text3">
+                    <h1>20+</h1>
+                    <h2>Meter Big Air Jumps</h2>
+                </div>
+                <div class="text4">
+                    <h1>100%</h1>
+                    <h2>Sub-zero Adrenaline</h2>
+                </div>
+            </div>
+        </section>
+
+        <section class="evolution">
+            <div class="evolution-content">
+                <div class="evolution-left">
+                    <div class="img-ski">
+                        <img src="./assets/img/MinigalerySkiHome.png" alt="" />
+                    </div>
+                    <div class="img-hockey">
+                        <img src="./assets/img/MinigaleryHockeyHome.png" alt="" />
+                    </div>
+                    <div class="img-snow">
+                        <img src="./assets/img/MinigalerySnowHome.png" alt="" />
+                    </div>
+                </div>
+                <div class="evolution-rigth">
+                    <div class="evolution-title">
+                        <div class="eyebrow">
+                            <h3>02 - Evolution</h3>
+                        </div>
+                        <h1>REBELLION IN THE SNOW,</h1>
+                        <h1>ELITE ON THE ICE</h1>
+                    </div>
+                    <div class="subtitle">
+                        <h2>Where style broke the rules.</h2>
+                    </div>
+                    <div class="evolution-text">
+                        <p>What began by challenging the norms at ski resorts and on frozen lakes in North America is now at the forefront of extreme sports. Snowboarding and freestyle 
+                            skiing broke the rules to prioritize style, while ice hockey pushed speed and physical 
+                            contact to the limit.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner">
+            <div class="banner-content">
+                <div class="banner-star">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+                        <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <g id="rama">
+                            <line x1="32" y1="32" x2="32" y2="8" />
+                            <polyline points="26,15 32,20 38,15" />
+                            <polyline points="28,11 32,14 36,11" />
+                            <polyline points="24,22 32,26 40,22" />
+                            </g>
+                            <use href="#rama" transform="rotate(60 32 32)" />
+                            <use href="#rama" transform="rotate(120 32 32)" />
+                            <use href="#rama" transform="rotate(180 32 32)" />
+                            <use href="#rama" transform="rotate(240 32 32)" />
+                            <use href="#rama" transform="rotate(300 32 32)" />
+                        </g>
+                        <circle cx="32" cy="32" r="3.6" fill="currentColor" />
+                    </svg>
+                </div>
+                <div class="banner-text">
+                    <h3>"COLD AIR. HOT BLOOD. NO LIMITS."</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="before-ride">
+            <div class="before-ride-content">
+                <div class="before-ride-content-left">
+                    <div class="before-ride-title">
+                        <div class="eyebrow">
+                            <h3>03 - Before you ride</h3>
+                        </div>
+                        <h1>Before you</h1>
+                        <h1>Drop in</h1>
+                    </div>
+                    <div class="subtitle">
+                        <h2>Get ready for the cold.</h2>
+                    </div>
+                    <div class="before-ride-text">
+                        <p>A great session on snow or ice begins before you reach the slopes or hit the rink. Inspect your equipment, 
+                            respect the conditions, and master the basics to ride and play safer.
+                        </p>
+                    </div>
+                </div>
+                <div class="before-ride-content-rigth">
+                    <div class="text1">
+                        <h1>01</h1>
+                        <div class="content">
+                            <h2>Gear</h2>
+                            <p>Dress in layers and wear a helmet, goggles and waterproof gloves.</p>
+                        </div>
+                    </div>
+                    <div class="text2">
+                        <h1>02</h1>
+                        <div class="content">
+                            <h2>Safety</h2>
+                            <p>Warm up, follow the signs and choose runs that match your level.</p>
+                        </div>
+                    </div>
+                    <div class="text3">
+                        <h1>03</h1>
+                        <div class="content">
+                            <h2>Conditions</h2>
+                            <p>Check the weather, snow report and avalanche risk before you go.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="disciplines">
+            <div class="eyebrow">
+                <h3>04 - Disciplines</h3>
+            </div>
+            <div class="disciplines-title">
+                <h1>THE THREE PILLARS OF WINTER CULT</h1>
+                <div class="subtitle">
+                    <h2>Passion. Action. Adrenaline.</h2>
+                </div>
+            </div>
+            <div class="disciplines-content">
+                <div class="card1">
+                    <img src="./assets/img/DisciplinesSnow.png" alt="Snowboarding">
+                    <div class="card-content">
+                        <h3>01. SNOWBOARDING</h3>
+                        <p>Experience the thrill of sliding down snowy slopes, performing tricks and carving through fresh powder.</p>
+                    </div>
+                    <div class="btn">
+                        <a href=""><button type="button">MORE INFO</button></a>
+                    </div>
+                </div>
+                <div class="card2">
+                    <img src="./assets/img/DisciplinesHockey.png" alt="Hockey">
+                    <div class="card-content">
+                        <h3>02. ICE HOCKEY</h3>
+                        <p>A fast-paced team sport where players compete on ice using sticks and a puck to score goals.</p>
+                    </div>
+                    <div class="btn">
+                        <a href=""><button type="button">MORE INFO</button></a>
+                    </div>
+                </div>
+                <div class="card3">
+                    <img src="./assets/img/DisciplinesSki.png" alt="Ski">
+                    <div class="card-content">
+                        <h3>03. FREESTYLE SKIING</h3>
+                        <p>Combine speed, balance and creativity to perform spectacular jumps, spins and tricks in the air.</p>
+                    </div>
+                    <div class="btn">
+                        <a href=""><button type="button">MORE INFO</button></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="content-footer">
+            <div class="footer1">
+                <img src="./assets/img/logo.png" alt="Logo">
+            </div>
+            <div class="footer2">
+                <h2>About us</h2>
+                <p>Wintercult is your go-to hub for skiing, snowboarding, and ice hockey. Featuring the latest news, 
+                    gear guides, and practical tips for those who live for winter all year round.
+                </p>
+            </div>
+            <div class="footer3">
+                <h2>Sections</h2>
+                <div class="content-footer3">
+                    <a href="#"><h2>Home</h2></a>
+                    <a href="./sport.html"><h2>Sports</h2></a>
+                    <a href="./events.html"><h2>Events</h2></a>
+                    <a href="./contact.html"><h2>Contact</h2></a>
+                </div>
+            </div>
+            <div class="footer4">
+                <h2>FOLLOW US</h2>
+                <div class="redes">
+                    <div class="instagram">
+                        <a href="#">
+                            <h2>Instagram</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="tiktok">
+                        <a href="#">
+                            <h2>Tiktok</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-tiktok" viewBox="0 0 16 16">
+                                <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="twitter">
+                        <a href="#">
+                            <h2>Twitter</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="youtube">
+                        <a href="#">
+                            <h2>Youtube</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="subfooter">
+            <div class="subfooter-content">
+                <h2>COPYRIGHT 2026 - WINTERCULT</h2>
+                <h2>PRIVACY POLICY · LEGAL TERMS</h2>
+            </div>
+        </div>
+    </footer>
+</body>
